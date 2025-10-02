@@ -1,0 +1,27 @@
+Input file: psiblast-I20250915-220710-0506-68843684-p1m-entries-fasta.txt
+Total records: 73
+Unique sequences kept: 64
+Duplicate records removed: 9
+
+Length statistics (of normalized sequences):
+  count: 73
+  min: 29
+  max: 426
+  mean: 101.13698630136986
+  median: 75
+  stdev: 76.5359964454804
+  variance: 5857.758751902587
+
+Duplicate details (kept header -> duplicate headers):
+> UNIPROT:GLUCL_ANGRO P63295 Glucagon-like peptide (GLP)  (duplicates: 1)
+    UNIPROT:GLUCL_ANGAN P63294 Glucagon-like peptide (GLP)
+> UNIPROT:GLUC_SAISC P68275 Glucagon  (duplicates: 2)
+    UNIPROT:GLUC_RABIT P68274 Glucagon, UNIPROT:GLUC_CAMDR P68273 Glucagon
+> UNIPROT:GLUC_MELGA P68260 Glucagon  (duplicates: 1)
+    UNIPROT:GLUC_DIDVI P18108 Glucagon
+> UNIPROT:GLUC_STRCA P68953 Glucagon  (duplicates: 3)
+    UNIPROT:GLUC_TRASC P68955 Glucagon, UNIPROT:GLUC_ANAPL P68952 Glucagon, UNIPROT:GLUC_ALLMI P68954 Glucagon
+> UNIPROT:GLUC_PLAFE P68956 Glucagon  (duplicates: 1)
+    UNIPROT:GLUC_THUOB P68957 Glucagon
+> UNIPROT:EXE4_HELSU P26349 Exendin-4 (atide) (Precursor)  (duplicates: 1)
+    UNIPROT:EXE4_HELSC C6EVG1 Exendin-4 (Precursor)
